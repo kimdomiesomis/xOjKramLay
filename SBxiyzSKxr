@@ -1,0 +1,21 @@
+```python
+import random
+
+random_number = random.randint(1, 100)
+
+if random_number % 2 == 0:
+    print("Random number is even")
+else:
+    print("Random number is odd")
+
+for i in range(random_number):
+    print("Hello, world!")
+
+def factorial(n):
+    if n == 0:
+        return 1
+    else:
+        return n * factorial(n-1)
+
+print("Factorial of random number is:", factorial(random_number))
+```
